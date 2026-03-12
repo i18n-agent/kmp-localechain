@@ -1,0 +1,10 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/locale-chain/build
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin
+/kotlin-js-store
