@@ -2,7 +2,7 @@ package com.i18nagent.localechain
 
 internal object FallbackMap {
 
-    fun defaults(): Map<String, List<String>> = mapOf(
+    val defaults: Map<String, List<String>> = mapOf(
         // Portuguese
         "pt-BR" to listOf("pt-PT", "pt"),
         "pt-PT" to listOf("pt"),

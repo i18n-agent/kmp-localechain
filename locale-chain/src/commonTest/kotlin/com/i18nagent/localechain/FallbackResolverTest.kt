@@ -7,7 +7,7 @@ import kotlin.test.assertTrue
 
 class FallbackResolverTest {
 
-    private val defaults = FallbackMap.defaults()
+    private val defaults = FallbackMap.defaults
 
     @Test
     fun fullChain_includes_default_locale_at_end() {

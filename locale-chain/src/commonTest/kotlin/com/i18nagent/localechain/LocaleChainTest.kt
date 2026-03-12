@@ -132,4 +132,18 @@ class LocaleChainTest {
             LocaleChain.resolve("pt-BR", emptyMap())
         }
     }
+
+    @Test
+    fun chainFor_throws_if_not_configured() {
+        assertFailsWith<IllegalStateException> {
+            LocaleChain.chainFor("pt-BR")
+        }
+    }
+
+    @Test
+    fun resolve_async_throws_if_not_configured() = runTest {
+        assertFailsWith<IllegalStateException> {
+            LocaleChain.resolve("pt-BR") { emptyMap() }
+        }
+    }
 }

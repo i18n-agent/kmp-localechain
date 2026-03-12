@@ -7,7 +7,7 @@ import kotlin.test.assertTrue
 
 class FallbackMapTest {
 
-    private val defaults = FallbackMap.defaults()
+    private val defaults = FallbackMap.defaults
 
     @Test
     fun portuguese_chains_correct() {

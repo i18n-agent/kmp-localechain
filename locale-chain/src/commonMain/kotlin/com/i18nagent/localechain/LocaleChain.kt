@@ -25,7 +25,7 @@ object LocaleChain {
      */
     fun configure(defaultLocale: String = "en") {
         resolver = FallbackResolver(
-            fallbacks = FallbackMap.defaults(),
+            fallbacks = FallbackMap.defaults,
             defaultLocale = defaultLocale
         )
     }
@@ -39,7 +39,7 @@ object LocaleChain {
      */
     fun configure(overrides: Map<String, List<String>>, defaultLocale: String = "en") {
         resolver = FallbackResolver(
-            fallbacks = FallbackMap.merge(FallbackMap.defaults(), overrides),
+            fallbacks = FallbackMap.merge(FallbackMap.defaults, overrides),
             defaultLocale = defaultLocale
         )
     }
@@ -58,7 +58,7 @@ object LocaleChain {
         defaultLocale: String = "en"
     ) {
         val effective = if (mergeDefaults) {
-            FallbackMap.merge(FallbackMap.defaults(), fallbacks)
+            FallbackMap.merge(FallbackMap.defaults, fallbacks)
         } else {
             fallbacks
         }
