@@ -247,6 +247,14 @@ Yes. Call `LocaleChain.reset()` to clear configuration.
 **What if my app's default language is not English?**
 Use `LocaleChain.configure(defaultLocale = "de")` (or `"fr"`, `"ja"`, etc.) to set your base locale.
 
+## Example
+
+A runnable JVM example is included in the `example/` directory:
+
+```bash
+cd example && ../gradlew run
+```
+
 ## Contributing
 
 - Open issues for bugs or feature requests.

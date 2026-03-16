@@ -31,7 +31,9 @@ kotlin {
 
 publishing {
     publications.withType<MavenPublication> {
-        artifactId = "locale-chain-kmp"
+        // Keep Kotlin's default per-target suffixed artifactIds (e.g. locale-chain-kmp-jvm)
+        // but rebase them from "locale-chain" to "locale-chain-kmp"
+        artifactId = artifactId.replace("locale-chain", "locale-chain-kmp")
 
         pom {
             name.set("LocaleChain for Kotlin Multiplatform")
